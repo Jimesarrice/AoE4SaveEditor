@@ -125,3 +125,12 @@ python tests/gui_smoke.py         # 界面冒烟测试
 
 仅供单机/离线修改自己的存档。修改存档可能影响成就、云同步或联机体验，
 请先备份（工具会自动备份到 `backups/`）。改动前建议关闭 Steam 云同步。
+
+本项目与 Microsoft / Relic Entertainment / World's Edge 无关，
+Age of Empires 为微软的注册商标。所有格式结论均来自对**自己本机存档**的静态分析。
+
+## 9. 许可证
+
+[MIT](LICENSE) © 2026 Jimes
+
+欢迎 issue / PR。
