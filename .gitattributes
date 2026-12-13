@@ -1,0 +1,8 @@
+# 统一用 LF 存仓库，避免 Windows 上的换行抖动
+* text=auto
+*.py   text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.bat  text eol=crlf
+*.png  binary
+*.jpg  binary
