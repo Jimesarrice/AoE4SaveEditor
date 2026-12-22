@@ -1,6 +1,6 @@
 # 帝国时代 IV 存档修改器
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 
 图形化的 AoE4 `datastore` 编辑器：自动找到你的存档，把所有解析出来的字段列成表，
@@ -86,7 +86,7 @@ AoE4SaveEditor/
 │   ├── save_dryrun.py         在临时副本上跑完整保存流程
 │   └── gui_smoke.py           界面冒烟测试
 ├── requirements.txt
-├── LICENSE                    MIT
+├── LICENSE                    MITNC-1.0
 └── backups/                   每次保存的自动备份（运行后生成，已 gitignore）
 ```
 
@@ -131,6 +131,6 @@ Age of Empires 为微软的注册商标。所有格式结论均来自对**自己
 
 ## 9. 许可证
 
-[MIT](LICENSE) © 2026 Jimes
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 Jimes (GitHub @Jimesarrice)
 
 欢迎 issue / PR。
